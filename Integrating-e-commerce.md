@@ -12,7 +12,7 @@ TODO - describe script
 TODO - describe script
 
 ## 3. Behavee product catalog
-TODO - describe script
+TODO - provide the API URL or XML and store for uploading product catalog
 
 ## 4. Behavee form value tracker
 TODO - describe script
