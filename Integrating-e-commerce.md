@@ -18,7 +18,7 @@ addEcommerceItem(productSKU, productName, productCategory, price, quantity)`
 1. Only orderId and grandTotal (ie. revenue) are required.
 
 ### Add product to the order ###
-```
+```javascript
 _paq.push(['addEcommerceItem',
     "40fb5406", // (required) SKU: Product unique identifier
     "40″ Thomson 40FB5406", // (optional) Product name
@@ -35,7 +35,7 @@ _paq.push(['trackPageView']);
 ```
 
 ### Specify the order details to Behavee server &amp; sends the data to Behavee server ###
-```
+```javascript
 // as in adding items to cart, call function addEcommerceItem to add items into order 
 _paq.push(['addEcommerceItem',
     "40fb5406", // (required) SKU: Product unique identifier
@@ -64,7 +64,7 @@ _paq.push(['trackPageView']);
 - following code is added to the Product page for the product 50″ Samsung UE50MU6192 which is in the 
   categories "Electronics","TV","Smart TV","Samsung Giant TV":
 
-```
+```javascript
 _paq.push(['setEcommerceView',
     "50mu6192", // (required) SKU: Product unique identifier
     "50″ Samsung UE50MU6192", // (optional) Product name
@@ -77,7 +77,7 @@ _paq.push(['setEcommerceView',
 - this code is added on the Category page "Ultrabooks”
 - on a category page, productSKU and productName are not applicable and are set to false
 
-```
+```javascript
 _paq.push(['setEcommerceView',
     productSku = false, // No product on Category page
     productName = false, // No product on Category page
@@ -86,16 +86,18 @@ _paq.push(['setEcommerceView',
 ```
 
 ### Get visitorid with javascript ###
-```
+
+```javascript
 var visitor_id;
 _paq.push([ function() { visitor_id = this.getVisitorId(); }]);
-
+```
 
 ## 3. Behavee product catalog
 TODO - provide the API URL or XML and store for uploading product catalog
 
 ## 4. Behavee form value tracker
-```
+
+```javascript
 if (window._paq && window._paq !== null) {
     document.getElementById("firstname").addEventListener('blur', function (evt) {
         _paq.push(['trackContentInteraction', 'inputBlur', this.id, this.value, '']);
