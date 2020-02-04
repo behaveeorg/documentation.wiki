@@ -8,12 +8,12 @@ _[Diagram resource](https://www.draw.io/#G1N_Ok_ZBF_wvC0fCOMOrpA4uLhnFBIEK8)_
 ## 1. Behavee basic tracking
 TODO - describe script
 
-## 1. Behavee e-commerce
+## 2. Behavee e-commerce
 TODO - describe script
 
-## 1. Behavee product catalog
+## 3. Behavee product catalog
 TODO - describe script
 
-## 1. Behavee form value tracker
+## 4. Behavee form value tracker
 TODO - describe script
 
