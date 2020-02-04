@@ -15,5 +15,32 @@ TODO - describe script
 TODO - provide the API URL or XML and store for uploading product catalog
 
 ## 4. Behavee form value tracker
-TODO - describe script
 
+`
+if (window._paq && window._paq !== null) {
+    document.getElementById("firstname").addEventListener('blur', function (evt) {
+        _paq.push(['trackContentInteraction', 'inputBlur', this.id, this.value, '']);
+    });
+    document.getElementById("lastname").addEventListener('blur', function (evt) {
+        _paq.push(['trackContentInteraction', 'inputBlur', this.id, this.value, '']);
+    });
+    document.getElementById("company").addEventListener('blur', function (evt) {
+        _paq.push(['trackContentInteraction', 'inputBlur', this.id, this.value, '']);
+    });
+    document.getElementById("telephone").addEventListener('blur', function (evt) {
+        _paq.push(['trackContentInteraction', 'inputBlur', this.id, this.value, '']);
+    });
+    document.getElementById("e-mail").addEventListener('blur', function (evt) {
+        _paq.push(['trackContentInteraction', 'inputBlur', this.id, this.value, '']);
+    });
+    document.getElementById("note").addEventListener('blur', function (evt) {
+        _paq.push(['trackContentInteraction', 'inputBlur', this.id, this.value, '']);
+    });
+    /*
+    Add id to 
+    document.getElementById("id-of-submit-button").addEventListener('click', function (evt) {
+        _paq.push(['trackContentInteraction', 'formSubmit', this.id, '', 'https://www.behavee.com/kontakt);
+    });
+    */
+}
+`
