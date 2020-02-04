@@ -9,7 +9,7 @@ _[Diagram resource](https://www.draw.io/#G1N_Ok_ZBF_wvC0fCOMOrpA4uLhnFBIEK8)_
 TODO - describe script
 
 ## 2. Behavee e-commerce
-addEcommerceItem(productSKU, productName, productCategory, price, quantity)`
+`addEcommerceItem(productSKU, productName, productCategory, price, quantity)`
 1. This adds a product into the order, and must be called for each product in the order. 
 1. ProductSKU is a required parameter, it is also recommended that you send other parameters if they are applicable in your Ecommerce shop.
 
