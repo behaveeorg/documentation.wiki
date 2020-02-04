@@ -16,7 +16,6 @@ TODO - provide the API URL or XML and store for uploading product catalog
 
 ## 4. Behavee form value tracker
 
-`
 if (window._paq && window._paq !== null) {
     document.getElementById("firstname").addEventListener('blur', function (evt) {
         _paq.push(['trackContentInteraction', 'inputBlur', this.id, this.value, '']);
@@ -43,4 +42,4 @@ if (window._paq && window._paq !== null) {
     });
     */
 }
-`
+
