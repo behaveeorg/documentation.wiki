@@ -2,7 +2,7 @@ Following document describes the process and components needed for integration o
 For getting of all Behavee benefits including influence statistics, content attractivity calculations, channel performance and ability to increase revenue and conversions, all following Behavee components must be integrated.
 Picture below depicts what components need to be integrated.
 
-![](https://github.com/behaveeorg/documentation/blob/master/images/BehaveeIntegrationComponents-Non e-commerce.jpg)
+![](https://github.com/behaveeorg/documentation/blob/master/images/BehaveeIntegrationComponents-Non%20e-commerce.jpg)
 _[Diagram resource](https://www.draw.io/#G1N_Ok_ZBF_wvC0fCOMOrpA4uLhnFBIEK8)_
 
 ## 1. Behavee basic tracking
