@@ -5,5 +5,5 @@ Behavee is intended for tracking and analysis of activities, preferences and fut
 
 ***
 The type of integration depends on Company market segment:
-1. Media Company or Company, which wants to analyse just Customers without their purchase activities
-1. E-commerce Companies selling products
+1. [E-commerce company](https://github.com/behaveeorg/documentation/wiki/Integrating-e-commerce) selling products
+1. [Media Company ](TODO) or Company, which wants to analyse just Customers without their purchase activities
