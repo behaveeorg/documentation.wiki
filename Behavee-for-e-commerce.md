@@ -111,7 +111,8 @@ _paq.push([ function() { visitor_id = this.getVisitorId(); }]);
 ```
 
 ## 3. Behavee product catalog
-TODO - provide the API URL or XML and store for uploading product catalog
+
+Product catalog can be uploaded using `POST https://portal.behavee.com/api/v1/partners/{partner_id}/sites/{site_id}/products` endpoint.
 
 ## 4. Behavee form value tracker
 To enable tracking and analysis of values in Company forms (e.g. Customer e-mails, Phone numbers, addresses etc...), Company needs to integrate following script to each analysed form. Element id represents the ID of tracked form field (e.g. firstName).
