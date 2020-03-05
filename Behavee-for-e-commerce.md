@@ -11,7 +11,7 @@ To enable basic tracking Partner needs to integrate following script to it pages
 var _paq = _paq || [];
 _paq.push(['setRequestMethod', 'POST']);
 _paq.push(['setDocumentTitle', document.domain + "/" + document.title]);
-_paq.push(['setCookieDomain', 'https://partnerSite']);
+_paq.push(['setCookieDomain', 'https://WEBSITE_URL']);
 _paq.push(['enableLinkTracking']);
 (function() {
 var r=document.domain;
