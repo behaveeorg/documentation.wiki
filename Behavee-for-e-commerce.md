@@ -17,7 +17,7 @@ _paq.push(['enableLinkTracking']);
 var r=document.domain;
 var u="https://analytics.behavee.com/";
 _paq.push(['setTrackerUrl', u+'api/'+r+'/index.php']);
-_paq.push(['setSiteId', '232']);
+_paq.push(['setSiteId', 'YOUR_SITE_ID_HERE']);
 var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
 g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'assets/scripts/'+r+'.js';
 s.parentNode.insertBefore(g,s);
