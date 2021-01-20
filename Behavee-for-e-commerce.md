@@ -110,6 +110,9 @@ var visitor_id;
 _paq.push([ function() { visitor_id = this.getVisitorId(); }]);
 ```
 
+### Sample of creating own tracking for e-commerce subject
+https://github.com/behaveeorg/documentation/wiki/Behavee-for-e-commerce-integration-sample-(creating-tracking-js-script-for-Shoptet) 
+
 ## 3. Behavee product catalog
 
 Product catalog can be uploaded using `POST https://portal.behavee.com/api/v1/partners/{partner_id}/sites/{site_id}/products` endpoint.
